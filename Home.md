@@ -3,8 +3,8 @@
 
 Domeless Solar Telescope
 
-1. [観測手順](https://github.com/dstproj/dstsp/wiki/観測手順)
-2. [ライン組み合わせ](https://github.com/dstproj/dstsp/wiki/ライン組み合わせ)
+1. [観測手順](https://github.com/hidaproj/dstsp/wiki/観測手順)
+2. [ライン組み合わせ](https://github.com/hidaproj/dstsp/wiki/ライン組み合わせ)
 3. [IQUVの作り方](#)
 
 #### 必要なアップデート
