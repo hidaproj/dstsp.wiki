@@ -1,5 +1,5 @@
 ## DST Horizontal spectro-polarimeter
-***
+---
 
 Domeless Solar Telescope
 
@@ -8,7 +8,7 @@ Domeless Solar Telescope
 3. [IQUVの作り方](#)
 
 #### 必要なアップデート
-***
+---
 
 1. 観測手順の説明写真を加えること
 
@@ -18,7 +18,7 @@ Domeless Solar Telescope
 
 
 #### 色んなリンク
-***
+---
 
 - [Markdownの書き方](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 - [Domeless Solar Telescope データアーカイブ](http://www.hida.kyoto-u.ac.jp/DST/)
