@@ -4,6 +4,8 @@
 
 ---
 
+> 注意：以下のパラメータは全部プロミネンスの観測例
+
 1. [slit jaw (not yet finished)](https://github.com/hidaproj/dstsp/wiki/IDL_slitjaw)
 2. [PC4](https://github.com/hidaproj/dstsp/wiki/IDL_PC4)
 3. [PC3](https://github.com/hidaproj/dstsp/wiki/IDL_PC3)
