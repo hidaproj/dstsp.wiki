@@ -14,9 +14,13 @@
 		3. [IDL: PC3](https://github.com/hidaproj/dstsp/wiki/IDL_PC3)
 		4. [IDL: PC2](https://github.com/hidaproj/dstsp/wiki/IDL_PC2)
 		5. [IDL: PC1](https://github.com/hidaproj/dstsp/wiki/IDL_PC1)
-	4. [観測開始](https://github.com/hidaproj/dstsp/wiki/観測開始)
-    5. [キャリブレーション、フラット、ダーク](#)
-    6. [観測終了](https://github.com/hidaproj/dstsp/wiki/観測終了)
+    4. [観測の流れ](#)
+        1. [targetの観測](#)
+        2. [キャリブレーションデータの取得](#)
+            1. [...](#)
+            2. [...](#)
+        3. [...](#)
+    5. [観測終了](#)
 
 2. [ライン組み合わせ](https://github.com/hidaproj/dstsp/wiki/ライン組み合わせ)
   
