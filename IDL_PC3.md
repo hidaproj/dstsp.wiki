@@ -36,11 +36,9 @@
 	- gain: 0
 	- キーボード`[enter]`を押す
 
-6. binning。prominence光量足りないので、binxとbinyを`4`にしたほうがいい。光球の場合は`1`
+6. binning。prominence光量足りないので、`4`にしたほうがいい。光球の場合は`1`
 
-	- binx: 4 
-	- キーボード`[enter]`を押す
-	- biny: 4  
+	- bin: 4 
 	- キーボード`[enter]`を押す
 
 7. 同期を確保するための待つ時間（臨機応変）
@@ -48,20 +46,16 @@
 	- Waiting: 12 sec
 	- キーボード`[enter]`を押す
 
-8. cadence modeまだできてないので、
-
-	- `[free on]` をチェック。cadenceは効かなくなる
-
-9. 波長対応関係
+8. 波長対応関係
 
 	- Wavelength: 8542 A
 	- - キーボード`[enter]`を押す
 
-10. 波長板の名前
+9. 波長板の名前
 
 	- Wave plate: LUCEO127#2
 
-11. filename を決める。これはデータの名前の頭になる。
+10. filename を決める。これはデータの名前の頭になる。
 
 	- Fname: pro 　（prominenceの場合）
 	- キーボード`[enter]`を押す
