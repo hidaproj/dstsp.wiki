@@ -16,7 +16,7 @@
 	```
     IDL> .r xeva640_obs
 	```
-
+![](http://www.kwasan.kyoto-u.ac.jp/~anan/shed/xeva_1.png)
 3. preview
 
 	- `[Preview]` をクリック
