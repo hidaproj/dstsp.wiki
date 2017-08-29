@@ -17,6 +17,8 @@
     IDL> .r hsp_sub
 	```
 
+![](http://www.kwasan.kyoto-u.ac.jp/~anan/shed/hsp_sub_1.png)
+
 3. preview
 
 	- `[Preview start]` をクリック
