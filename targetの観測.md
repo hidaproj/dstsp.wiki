@@ -6,34 +6,39 @@
 ---
 
 
-1. PC1以外をExternal trigger待ち状態にする
+1. PC1以外をExternal trigger待ち状態に
     
-	- PC2, PC3, PC4の`[GET(POL)start]`をクリック
+    - PC2, PC3, PC4の`[GET(POL)start]`をクリック
 
 
-2. 観測を開始する
+![](http://www.kwasan.kyoto-u.ac.jp/~anan/shed/hsp_sub_1.png)
+
+
+2. 観測開始
     
-	- PC1の`[GET(POL)start]`をクリック 
-
-
-3. 4つのPC全てでデータが取れたことを確認する
+    - PC1の`[GET(POL)start]`をクリック 
 
 
 
-4. ２セット目のデータを取得する
+3. データ取得の確認
 
-       -  PC1の`[GET(POL)start]`を再びクリック
+    - window上に取得枚数が表示される    
  
+4. ２セット目のデータ取得
 
-5. 3セット目以降のデータを取得する（手順３、４の繰り返し）
+    - PC1の`[GET(POL)start]`をクリック 
 
-6. targetの観測を終了する
 
-        -  IDLにwaiting の表示が出ている間に PC2, PC3, PC4の`[GET(POL)start]`をクリック
+5. 3セット目以降のデータ取得（手順３、４の繰り返し）
+
+
+6. targetの観測終了
+
+    - IDLにwaiting の表示が出ている間に PC2, PC3, PC4の`[GET(POL)stop]`をクリック
  
 
 	
 
 ---
-[previous step](https://github.com/hidaproj/dstsp/wiki/IDL_slitjaw)[next step](https://github.com/hidaproj/dstsp/wiki/IDL_PC3)
+
 
