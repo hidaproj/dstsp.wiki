@@ -34,7 +34,9 @@
 
 6. targetの観測終了
 
-    - IDLにwaiting の表示が出ている間に PC2, PC3, PC4の`[GET(POL)stop]`をクリック
+    > IDL 上で waitingと表示されている間に、 
+    - PC2, PC3, PC4の`[GET(POL)stop]`をクリック
+   
  
 
 	
