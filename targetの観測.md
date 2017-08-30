@@ -16,7 +16,7 @@
 
 2. PC1のstartを押して観測を開始する
 	
-        -　PC1の' [GET(POL)start]'をクリック
+        * PC1の' [GET(POL)start]'をクリック
 
 
 3. PC1, PC2, PC3, PC4でデータが取れたことを確認する
