@@ -10,7 +10,7 @@
 
 1. PC2, PC3, PC4をExternal trigger待ち状態にする
     
-	- PC2, PC3, PC4の`GET(POL)start`をクリック
+	- PC2, PC3, PC4の`[GET(POL)start]`をクリック
 
 
 
