@@ -14,12 +14,17 @@
 		3. [IDL: PC3](https://github.com/hidaproj/dstsp/wiki/IDL_PC3)
 		4. [IDL: PC2](https://github.com/hidaproj/dstsp/wiki/IDL_PC2)
 		5. [IDL: PC1](https://github.com/hidaproj/dstsp/wiki/IDL_PC1)
+
     4. [観測開始](https://github.com/hidaproj/dstsp/wiki/%E8%A6%B3%E6%B8%AC%E9%96%8B%E5%A7%8B)
-        1. [targetの観測](#)
-        2. [キャリブレーションデータの取得](#)
-            1. [...](#)
-            2. [...](#)
-        3. [...](#)
+       - targetの観測
+          1. [プロミネンス](https://github.com/hidaproj/dstsp/wiki/target%E3%81%AE%E8%A6%B3%E6%B8%AC)
+
+       - キャリブレーションデータの取得
+          1. [直線偏光板](https://github.com/hidaproj/dstsp/wiki/%E7%9B%B4%E7%B7%9A%E5%81%8F%E5%85%89%E6%9D%BF)
+          2. [黒点](https://github.com/hidaproj/dstsp/wiki/%E9%BB%92%E7%82%B9)
+          3. [disk center](https://github.com/hidaproj/dstsp/wiki/disk-center)
+          4. [flat](https://github.com/hidaproj/dstsp/wiki/flat)
+          5. [dark](https://github.com/hidaproj/dstsp/wiki/dark)
     5. [観測終了](#)
 
 2. [ライン組み合わせ](https://github.com/hidaproj/dstsp/wiki/ライン組み合わせ)
