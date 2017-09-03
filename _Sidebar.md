@@ -25,7 +25,9 @@
           3. [disk center](https://github.com/hidaproj/dstsp/wiki/disk-center)
           4. [flat](https://github.com/hidaproj/dstsp/wiki/flat)
           5. [dark](https://github.com/hidaproj/dstsp/wiki/dark)
+
     5. [観測終了](#)
+        1. データ転送 
 
 2. [ライン組み合わせ](https://github.com/hidaproj/dstsp/wiki/ライン組み合わせ)
   
