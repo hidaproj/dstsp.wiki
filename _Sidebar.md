@@ -26,8 +26,8 @@
           4. [flat](https://github.com/hidaproj/dstsp/wiki/flat)
           5. [dark](https://github.com/hidaproj/dstsp/wiki/dark)
 
-    5. [観測終了](#)
-        1. データ転送 
+    5. 観測終了
+        1. [データ転送](https://github.com/hidaproj/dstsp/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E8%BB%A2%E9%80%81) 
         2. 片付け
 
 2. [ライン組み合わせ](https://github.com/hidaproj/dstsp/wiki/ライン組み合わせ)
