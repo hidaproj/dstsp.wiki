@@ -28,6 +28,7 @@
 
     5. [観測終了](#)
         1. データ転送 
+        2. 片付け
 
 2. [ライン組み合わせ](https://github.com/hidaproj/dstsp/wiki/ライン組み合わせ)
   
