@@ -45,7 +45,7 @@
     - `[Prep]`を押すとwindowが出る
     - click center between left and right images (左右２偏光のimageの間をクリック)
     - click a spectral line 
-    - click the same spectral line (5と同じスペクトルをクリック)
+    - click the same spectral line 
     - flatが自動的にsaveされる
 
 8. +Qの作成
