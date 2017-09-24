@@ -1,0 +1,70 @@
+## IQUVの作り方
+---
+
+**`[]`: ボタン** 
+
+---
+
+
+1. dstsvrにlogin
+
+    ```
+    $ssh observer@10.225.224.201
+    ```
+
+2. SSWidlを起動
+
+    ```    
+    $SSWidl
+    ```
+
+3. programの起動
+   
+   ```
+   IDL> dsthssp_cal
+   ```    
+ 
+4. cameraの選択
+
+    - ORCA-FLASH4.0 、XEVA-640、GE1650のいづれかをクリック
+
+5. Directoryの入力
+
+    - Directoryの名前はメモを参考
+
+6. Darkの作成
+
+    - dark* と入力し`Enter`をクリック
+    - file数が出てくる
+    - `[Prep]`を押すとdarkが自動的にsaveされる
+
+7. flatの作成
+
+    - flat* と入力し`Enter`をクリック
+    - file数が出てくる
+    - `[Prep]`を押すとwindowが出る
+    - click center between left and right images (左右２偏光のimageの間をクリック)
+    - click a spectral line 
+    - click the same spectral line (5と同じスペクトルをクリック)
+    - flatが自動的にsaveされる
+
+　
+8. +Qの作成
+
+    - ref* と入力し`Enter`をクリック
+    - file数が出てくる
+    - `[Prep]`を押すとwindowが出る
+    - click center between left and right images (左右２偏光のimageの間をクリック)
+    - click left hair line; click right hair line; click lower spectral line; click upper spectral line ; を２つの画像に対して行う
+    - window 1に位置合わせの結果が表示される
+    - save this result? y or n   
+    - yを押すと kxky.sav が作成される
+
+ 
+![](http://www.kwasan.kyoto-u.ac.jp/~anan/shed/hsp_sub_1.png)
+
+	
+
+---
+
+
