@@ -48,19 +48,54 @@
     - click the same spectral line (5と同じスペクトルをクリック)
     - flatが自動的にsaveされる
 
-　
 8. +Qの作成
 
     - ref* と入力し`Enter`をクリック
     - file数が出てくる
     - `[Prep]`を押すとwindowが出る
     - click center between left and right images (左右２偏光のimageの間をクリック)
-    - click left hair line; click right hair line; click lower spectral line; click upper spectral line ; を２つの画像に対して行う
+    - click left hair line; click right hair line; click lower spectral line; click upper spectral line 
+        - を２つの画像に対して行う
     - window 1に位置合わせの結果が表示される
     - save this result? y or n   
     - yを押すと kxky.sav が作成される
+    - continue
 
- 
+9. Hour Angle & Zenith Distance のデータ作成
+
+    - Directoryを選択
+    - 'PREP'を押すと完成
+
+10. 🔭のMuller Matirxを選択
+
+    - 例：?
+
+11. 円偏光のVの符号を指定
+
+    - とりあえず+Vを選択
+    - 後にHMIとの比較からVの符号を判断する 
+
+12. 黒点のデータのdemodulation
+
+    - FILEに sp* と入力し`Enter`をクリック
+    - file数が出てくる
+    - reductionをクリックするとIQUVが出る
+    - Vの符号をHMIと比較して確認（N極の黒点は短波長側が+V）  
+
+13. Prominenceのデータのdemodulation
+
+    - FILEに prm1* と入力し`Enter`をクリック
+    - file数が出てくる
+    - reductionをクリックするとIQUVが出る
+
+14. 結果を花山天文台のhomepageにupload
+
+    - Write Stokes spectra on HTML fileをクリック
+
+15. Exit
+
+    - programを保存する
+
 ![](http://www.kwasan.kyoto-u.ac.jp/~anan/shed/hsp_sub_1.png)
 
 	
