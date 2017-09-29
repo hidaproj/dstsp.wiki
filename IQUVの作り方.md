@@ -58,8 +58,10 @@
         - を２つの画像に対して行う
     - window 1に位置合わせの結果が表示される
     - save this result? y or n   
-    - yを押すと kxky.sav **(?)** が作成される
-    - continue
+    - yを押すと kxky.sav **(左右のimgの位置合わせ?)** が作成される
+    - **(回転波長板の？もう少し詳しく書いた方がよいかも)**start calculation of retardation and offset angle**(?)**　
+    - click left-lower corner; click right-upper corner; **(スペクトル含めない方がよい？)**
+    - ref.savが作成される（retardation(deg), frame rate(Hz), offset angle(deg), pol.deg） 
 
 9. Hour Angle & Zenith Distance のデータ作成
 
