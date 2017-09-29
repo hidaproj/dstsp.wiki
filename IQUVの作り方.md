@@ -48,7 +48,7 @@
     - click the same spectral line 
     - flatが自動的にsaveされる
 
-8. +Qの作成 **(why?)**
+8. +Qの作成 **(原理と目的を知りたい)**
 
     - ref* と入力し`Enter`をクリック
     - file数が出てくる
@@ -58,9 +58,9 @@
         - を２つの画像に対して行う
     - window 1に位置合わせの結果が表示される
     - save this result? y or n   
-    - yを押すと kxky.sav **(左右のimgの位置合わせ?)** が作成される
-    - **(回転波長板の？もう少し詳しく)**start calculation of retardation and offset angle**(?)**　
-    - click left-lower corner; click right-upper corner; **(スペクトル含めない方がよい？もう少し詳しく、intensityの変化は縦軸と横軸ほしい)**
+    - yを押すと kxky.sav が作成される　**(左右のimgの位置合わせ?)**
+    - start calculation of retardation and offset angle  **(回転波長板の？詳しく)**　
+    - click left-lower corner; click right-upper corner; **(スペクトル含めた広範囲？　詳しく, intensityの変化は縦軸と横軸ほしい)**
     - ref.savが作成される : retardation(deg), frame rate(Hz), offset angle(deg), pol.deg 
 
 9. Hour Angle & Zenith Distance のデータ作成
@@ -81,7 +81,7 @@
     - FILEに sp* と入力し`Enter`をクリック
     - file数が出てくる
     - reductionをクリックするとIQUVが出る
-    - Vの符号をHMIと比較して確認（N極の黒点は短波長側が+V　**(?)**）  
+    - Vの符号をHMIと比較して確認（N極の黒点は短波長側が+V　**?**）  
 
 13. Prominenceのデータのdemodulation
 
@@ -92,10 +92,12 @@
 14. 結果を花山天文台のhomepageにupload
 
     - Write Stokes spectra on HTML fileをクリック
+    - target : prominence
+    - observer : ...
 
 15. Exit
 
-    - programを保存する
+    - yes : programを保存する
 
 
 ---
