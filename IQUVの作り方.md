@@ -6,10 +6,10 @@
 ---
 
 
-1. dstsvrにlogin
+1. dst-spでdstsvrにlogin
 
     ```
-    $ssh observer@10.225.224.201
+    $ssh dst-sp@10.225.224.201
     ```
 
 2. SSWidlを起動
@@ -26,11 +26,11 @@
  
 4. cameraの選択
 
-    - ORCA-FLASH4.0 、XEVA-640、GE1650のいづれかをクリック
+    - ORCA-FLASH4.0 、XEVA-640、GE1650のいずれかをクリック
 
 5. Directoryの入力
 
-    - Directoryの名前はメモを参考
+    - ex) /mnt/HDD3TBn17/DST/sp/20170827/camera01/
 
 6. Darkの作成
 
