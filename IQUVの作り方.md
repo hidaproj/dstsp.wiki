@@ -59,14 +59,14 @@
     - window 1に位置合わせの結果が表示される
     - save this result? y or n   
     - yを押すと kxky.sav **(左右のimgの位置合わせ?)** が作成される
-    - **(回転波長板の？もう少し詳しく書いた方がよいかも)**start calculation of retardation and offset angle**(?)**　
-    - click left-lower corner; click right-upper corner; **(スペクトル含めない方がよい？)**
-    - ref.savが作成される（retardation(deg), frame rate(Hz), offset angle(deg), pol.deg） 
+    - **(回転波長板の？もう少し詳しく)**start calculation of retardation and offset angle**(?)**　
+    - click left-lower corner; click right-upper corner; **(スペクトル含めない方がよい？もう少し詳しく、intensityの変化は縦軸と横軸ほしい)**
+    - ref.savが作成される : retardation(deg), frame rate(Hz), offset angle(deg), pol.deg 
 
 9. Hour Angle & Zenith Distance のデータ作成
 
     - Directoryを選択
-    - 'PREP'を押すと完成
+    - 'PREP'を押すとhazd.savが作成される **(hour angle と zenith distanceでplot変えた方がよいかも)**
 
 10. 🔭のMuller Matirxを選択
 
@@ -75,20 +75,19 @@
 11. 円偏光のVの符号を指定
 
     - とりあえず+Vを選択
-    - 後にHMIとの比較からVの符号を判断する 
 
 12. 黒点のデータのdemodulation
 
     - FILEに sp* と入力し`Enter`をクリック
     - file数が出てくる
     - reductionをクリックするとIQUVが出る
-    - Vの符号をHMIと比較して確認（N極の黒点は短波長側が+V）  
+    - Vの符号をHMIと比較して確認（N極の黒点は短波長側が+V　**(?)**）  
 
 13. Prominenceのデータのdemodulation
 
     - FILEに prm1* と入力し`Enter`をクリック
     - file数が出てくる
-    - reductionをクリックするとIQUVが出る
+    - sunを選択し、reductionをクリックするとIQUVが出る
 
 14. 結果を花山天文台のhomepageにupload
 
@@ -98,9 +97,6 @@
 
     - programを保存する
 
-![](http://www.kwasan.kyoto-u.ac.jp/~anan/shed/hsp_sub_1.png)
-
-	
 
 ---
 
