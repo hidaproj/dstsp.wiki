@@ -44,11 +44,11 @@
     - file数が出てくる
     - `[Prep]`を押すとwindowが出る
     - click center between left and right images (左右２偏光のimageの間をクリック)
-    - click a spectral line 
+    - click a spectral line  **(why?)**
     - click the same spectral line 
     - flatが自動的にsaveされる
 
-8. +Qの作成
+8. +Qの作成 **(why?)**
 
     - ref* と入力し`Enter`をクリック
     - file数が出てくる
@@ -58,7 +58,7 @@
         - を２つの画像に対して行う
     - window 1に位置合わせの結果が表示される
     - save this result? y or n   
-    - yを押すと kxky.sav が作成される
+    - yを押すと kxky.sav **(?)** が作成される
     - continue
 
 9. Hour Angle & Zenith Distance のデータ作成
@@ -68,7 +68,7 @@
 
 10. 🔭のMuller Matirxを選択
 
-    - 例：?
+    - **(which?)**
 
 11. 円偏光のVの符号を指定
 
