@@ -8,10 +8,12 @@
 
 1. PC1以外をExternal trigger待ち状態に
     
-    - PC2, PC3, PC4の`[GET(POL)start]`をクリック
+    - PC2, PC3の`[GET(POL)start]`をクリック
+    - PC4のT-C mode obsの continuous`[Start]`をクリック
 
 
 ![](http://www.kwasan.kyoto-u.ac.jp/~anan/shed/hsp_sub_1.png)
+![](http://www.kwasan.kyoto-u.ac.jp/~anan/shed/xeva_1.png)
 
 
 2. 観測開始
@@ -36,6 +38,8 @@
 
     > IDL 上で waitingと表示されている間に、 
     - PC2, PC3, PC4の`[GET(POL)stop]`をクリック
+    - PC4のT-C mode obs,  continuous`[Stop]`をクリック
+
    
  
 
