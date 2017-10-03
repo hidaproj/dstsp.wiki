@@ -6,6 +6,7 @@ Domeless Solar Telescope
 1. [観測手順](https://github.com/hidaproj/dstsp/wiki/観測手順)
 2. [ライン組み合わせ](https://github.com/hidaproj/dstsp/wiki/ライン組み合わせ)
 3. [IQUVの作り方](https://github.com/hidaproj/dstsp/wiki/IQUV%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)
+4. [キャリブレーション観測]()
 
 #### 必要なアップデート
 ---
