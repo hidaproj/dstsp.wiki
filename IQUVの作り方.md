@@ -26,19 +26,25 @@
  
 4. cameraの選択
 
+    ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_camera.png)
+
     - ORCA-FLASH4.0 、XEVA-640、GE1650のいずれかをクリック
 
-5. Directoryの入力
+5. Directoryの選択
 
-    - ex) /mnt/HDD3TBn17/DST/sp/20170827/camera01/
+    ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_Dir.png)
 
 6. Darkの作成
+
+    ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_dark.png)
 
     - dark* と入力し`Enter`をクリック
     - file数が出てくる
     - `[Prep]`を押すとdarkが自動的にsaveされる
 
 7. flatの作成
+
+    ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_flat.png)
 
     - flat* と入力し`Enter`をクリック
     - file数が出てくる
@@ -49,6 +55,8 @@
     - flatが自動的にsaveされる
 
 8. 左右の画像の位置合わせ、回転波長板のパラメータの計算
+
+    ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_Q.png)
 
     - ref* と入力し`Enter`をクリック
     - file数が出てくる
@@ -65,18 +73,26 @@
 
 9. Hour Angle & Zenith Distance のデータ作成
 
+    ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_HAZD.png)
+
     - Directoryを選択
     - 'PREP'を押すとhazd.savが作成される **(hour angle と zenith distanceでplot変えた方がよいかも)**
 
 10. 🔭のMuller Matirxを選択
 
+    ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_DSTMM.png)
+
     - **(which?)**
 
 11. 円偏光のVの符号を指定
 
+    ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_signV.png)
+
     - とりあえず+Vを選択
 
 12. 黒点のデータのdemodulation
+
+    ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_reduction.png)
 
     - FILEに sp* と入力し`Enter`をクリック
     - file数が出てくる
@@ -84,6 +100,8 @@
     - Vの符号をHMIと比較して確認（N極の黒点は短波長側が+V　**?**）  
 
 13. Prominenceのデータのdemodulation
+
+    ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_reduction.png)
 
     - FILEに prm1* と入力し`Enter`をクリック
     - file数が出てくる
