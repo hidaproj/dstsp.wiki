@@ -48,7 +48,7 @@
     - click the same spectral line 
     - flatが自動的にsaveされる
 
-8. +Qの作成 **(原理と目的を知りたい)**
+8. 左右の画像の位置合わせ、回転波長板のパラメータの計算
 
     - ref* と入力し`Enter`をクリック
     - file数が出てくる
@@ -58,10 +58,10 @@
         - を２つの画像に対して行う
     - window 1に位置合わせの結果が表示される
     - save this result? y or n   
-    - yを押すと kxky.sav が作成される　**(左右のimgの位置合わせ?)**
-    - start calculation of retardation and offset angle  **(回転波長板の？詳しく)**　
-    - click left-lower corner; click right-upper corner; **(スペクトル含めた広範囲？　詳しく, intensityの変化は縦軸と横軸ほしい)**
-    - ref.savが作成される : retardation(deg), frame rate(Hz), offset angle(deg), pol.deg 
+    - yを押すと kxky.sav が作成される　; 位置合わせのsave file
+    - start calculation of retardation and offset angle 　
+    - click left-lower corner; click right-upper corner; **(スペクトル含めた広範囲？　intensityの変化は縦軸と横軸ほしい)**
+    - ref.savが作成される ; retardation(deg), frame rate(Hz), offset angle(deg), pol.deg のsave file
 
 9. Hour Angle & Zenith Distance のデータ作成
 
