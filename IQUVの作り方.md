@@ -68,7 +68,8 @@
     - save this result? y or n   
     - yを押すと kxky.sav が作成される　; 位置合わせのsave file
     - start calculation of retardation and offset angle 　
-    - click left-lower corner; click right-upper corner; **(スペクトル含めた広範囲？　intensityの変化は縦軸と横軸ほしい,offsetの図)**
+    - click left-lower corner; click right-upper corner; スペクトル含めた広範囲でよい
+    > **intensityの変化は縦軸と横軸ほしい,offsetの図, 原理**
     - ref.savが作成される ; retardation(deg), frame rate(Hz), offset angle(deg), pol.deg のsave file
 
 9. Hour Angle & Zenith Distance のデータ作成
@@ -82,7 +83,7 @@
 
     ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_DSTMM.png)
 
-    - **(which?)**
+    - He10830の場合は　2016-12-02w10830.sav
 
 11. 円偏光のVの符号を指定
 
@@ -97,7 +98,7 @@
     - FILEに sp* と入力し`Enter`をクリック
     - file数が出てくる
     - reductionをクリックするとIQUVが出る
-    - Vの符号をHMIと比較して確認（N極の黒点は短波長側が+V　**?**）  
+    - Vの符号をHMIと比較して確認（**N極の黒点は短波長側が+V？**）  
 
 13. Prominenceのデータのdemodulation
 
