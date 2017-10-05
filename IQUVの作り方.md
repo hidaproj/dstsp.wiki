@@ -99,6 +99,7 @@
     - file数が出てくる
     - reductionをクリックするとIQUVが出る
     - Vの符号をHMIと比較して確認（**N極の黒点は短波長側が+V？**）  
+    > ref.index はcalibration用なので気にしなくてよい
 
 13. Prominenceのデータのdemodulation
 
