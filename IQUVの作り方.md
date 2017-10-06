@@ -98,7 +98,7 @@
     - FILEに sp* と入力し`Enter`をクリック
     - file数が出てくる
     - reductionをクリックするとIQUVが出る
-    - Vの符号をHMIと比較して確認（**N極の黒点は短波長側が+V？**）  
+    - Vの符号をHMIと比較して確認（Vの短波長側の色がHMIと同じかどうか、Qでゼーマン効果が出ているか）  
     > ref.index はcalibration用なので気にしなくてよい
 
 13. Prominenceのデータのdemodulation
