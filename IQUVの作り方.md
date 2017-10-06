@@ -115,12 +115,12 @@
     - Write Stokes spectra on HTML fileをクリック
     - observer : name
     - Target : prominence
-    - http://www.hida.kyoto-u.ac.jp/DST/SP/DSTSP_2017.html にスペクトルがuploadされる
+    
 
 15. Exit
 
     - yes : programを保存する
-
+　　- http://www.hida.kyoto-u.ac.jp/DST/SP/DSTSP_2017.html にスペクトルがuploadされる
 
 ---
 
