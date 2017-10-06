@@ -91,7 +91,7 @@
 
     - とりあえず+Vを選択
 
-12. 黒点のデータのdemodulation
+12. 黒点のデータのdemodulation（**Vの符号きめるため**）
 
     ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_reduction.png)
 
@@ -105,9 +105,10 @@
 
     ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_reduction.png)
 
-    - FILEに prm1* と入力し`Enter`をクリック
+    - FILEに pr* と入力し`Enter`をクリック
     - file数が出てくる
     - sunを選択し、reductionをクリックするとIQUVが出る
+    - IDLのstepperというプログラムで結果を確認する
 
 14. 結果を花山天文台のhomepageにupload
 
