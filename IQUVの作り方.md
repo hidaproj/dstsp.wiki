@@ -112,8 +112,9 @@
 14. 結果を花山天文台のhomepageにupload
 
     - Write Stokes spectra on HTML fileをクリック
-    - target : prominence
-    - observer : ...
+    - observer : name
+    - Target : prominence
+    - http://www.hida.kyoto-u.ac.jp/DST/SP/ にスペクトルがuploadされる
 
 15. Exit
 
