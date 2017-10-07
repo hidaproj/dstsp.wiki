@@ -11,7 +11,7 @@
 
 4. データを取る（5セット程度）
 
-    1.   PC2、PC3の`[GET(POL)start]`、PC4のT-C mode continuous `[Start]`をクリック
+    1. PC2、PC3の`[GET(POL)start]`、PC4のT-C mode continuous `[Start]`をクリック
 
     2. PC1の`[GET(POL)]`をクリック
 
