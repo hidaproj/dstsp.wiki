@@ -13,7 +13,7 @@
     
     - 操作板のPolar angle
 
-5. データを取る（５セット程度）
+5. データを取る（10セット程度?）
 
     1.  PC2、PC3の`[GET(POL)start]`、PC4のT-C mode continuous `[Start]`をクリック
 
