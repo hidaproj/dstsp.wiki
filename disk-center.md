@@ -3,19 +3,15 @@
 目的：無偏光の光を望遠鏡に導入することでクロストークを調べる
 
 
-**`[]`: ボタン** 
-
 ---
 
-1.  観測室の電気を消す
+1.  望遠鏡をdisk centerに向ける
 
-2.  望遠鏡をdisk centerに向ける
+2.  intensityの調整（ND）
 
-3.  intensityの調整（ND）
+4. データを取る（5セット程度）
 
-4. データを取る（？セット程度）
-
-    1.  PC2、PC3、PC4の`[GET(POL)start]`をクリック
+    1.   PC2、PC3の`[GET(POL)start]`、PC4のT-C mode continuous `[Start]`をクリック
 
     2. PC1の`[GET(POL)]`をクリック
 
@@ -26,4 +22,4 @@
 5. 終了
 
     > IDLでwaitingの表示が出ている間に、
-    - PC2,PC3,PC4の`[GET(POL)stop]` をクリック
+    - PC2、PC3の`[GET(POL)stop]`、PC4のT-C mode continuous `[Stop]`をクリック
