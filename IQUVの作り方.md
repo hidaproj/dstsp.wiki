@@ -120,7 +120,7 @@
 15. Exit
 
     - yes : programを保存する
-　　- http://www.hida.kyoto-u.ac.jp/DST/SP/DSTSP_2017.html にスペクトルがuploadされる
+    - http://www.hida.kyoto-u.ac.jp/DST/SP/DSTSP_2017.html にスペクトルがuploadされる
 
 ---
 
