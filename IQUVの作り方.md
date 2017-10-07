@@ -54,7 +54,7 @@
     - click the same spectral line 
     - flatが自動的にsaveされる
 
-8. 左右の画像の位置合わせ、回転波長板のパラメータの計算
+8. +Q : 左右の画像の位置合わせ、回転波長板のパラメータの計算
 
     ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_Q.png)
 
@@ -62,13 +62,12 @@
     - file数が出てくる
     - `[Prep]`を押すとwindowが出る
     - click center between left and right images (左右２偏光のimageの間をクリック)
-    - click left hair line; click right hair line; click lower spectral line; click upper spectral line 
-        - を２つの画像に対して行う
+    - click left hair line; click right hair line; click lower spectral line; click upper spectral line を２つの画像に対して行う
     - window 1に位置合わせの結果が表示される　
     - save this result? y or n   
-    - yを押すと kxky.sav が作成される　; 位置合わせのsave file
+    - yを押すと kxky.sav が作成される　(位置合わせのsave file)
     - start calculation of retardation and offset angle 　
-    - click left-lower corner; click right-upper corner; スペクトル含めた広範囲でよい
+    - click left-lower corner; click right-upper corner (スペクトル含めた広範囲でよい)
     > **intensityの変化は縦軸と横軸ほしい,offsetの図, 原理**
     - ref.savが作成される ; retardation(deg), frame rate(Hz), offset angle(deg), pol.deg のsave file
 
