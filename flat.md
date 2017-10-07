@@ -2,25 +2,20 @@
  
 目的：カメラの感度補正
 
-**`[]`: ボタン** 
-
 ---
 
-1.  観測室の電気を消す
 
-2.  望遠鏡を光球に向ける 
+1.  望遠鏡を光球に向ける 
 
-3.  露出時間の入力
+2.  intensityの調整(ND)
 
-    - 必要であればNDフィルターを入れる
-
-4.  望遠鏡を動かす
+4.  望遠鏡を光球上で回す
     
     - 操作板のPolar angle
 
 5. データを取る（５セット程度）
 
-    1.  PC2、PC3、PC4の`[GET(POL)start]`をクリック
+    1.  PC2、PC3の`[GET(POL)start]`、PC4のT-C mode continuous `[Start]`をクリック
 
     2. PC1の`[GET(POL)]`をクリック
 
@@ -30,4 +25,4 @@
 
 6. 終了
  
-    - PC2,PC3,PC4の`[GET(POL)stop]` をクリック
+    - PC2、PC3の`[GET(POL)stop]`、PC4のT-C mode continuous `[Stop]`をクリック
