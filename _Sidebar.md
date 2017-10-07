@@ -8,14 +8,15 @@
 
     1. [観測の準備](https://github.com/hidaproj/dstsp/wiki/観測の準備)
     2. [パソコンとカメラのセットアップ](https://github.com/hidaproj/dstsp/wiki/パソコンとカメラのセットアップ)
-    3. [IDLセッティング](https://github.com/hidaproj/dstsp/wiki/IDLセッティング)
+    3. [（キャリブレーション観測の準備）](https://github.com/hidaproj/dstsp/wiki/%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%96%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A6%B3%E6%B8%AC%E3%81%AE%E6%BA%96%E5%82%99)
+    4. [IDLセッティング](https://github.com/hidaproj/dstsp/wiki/IDLセッティング)
 		1. [IDL: slitjaw](https://github.com/hidaproj/dstsp/wiki/IDL_slitjaw)
 		2. [IDL: PC4](https://github.com/hidaproj/dstsp/wiki/IDL_PC4)
 		3. [IDL: PC3](https://github.com/hidaproj/dstsp/wiki/IDL_PC3)
 		4. [IDL: PC2](https://github.com/hidaproj/dstsp/wiki/IDL_PC2)
 		5. [IDL: PC1](https://github.com/hidaproj/dstsp/wiki/IDL_PC1)
 
-    4. [観測開始](https://github.com/hidaproj/dstsp/wiki/%E8%A6%B3%E6%B8%AC%E9%96%8B%E5%A7%8B)
+    5. [観測開始](https://github.com/hidaproj/dstsp/wiki/%E8%A6%B3%E6%B8%AC%E9%96%8B%E5%A7%8B)
        
         1. [diskcenter](https://github.com/hidaproj/dstsp/wiki/disk-center)
         2. [**sunspot**](https://github.com/hidaproj/dstsp/wiki/%E9%BB%92%E7%82%B9) 
@@ -29,7 +30,7 @@
 
  
 
-    5. 観測終了
+    6. 観測終了
         1. [データ転送](https://github.com/hidaproj/dstsp/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E8%BB%A2%E9%80%81) 
         2. 片付け
 
