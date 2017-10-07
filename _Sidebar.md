@@ -16,15 +16,18 @@
 		5. [IDL: PC1](https://github.com/hidaproj/dstsp/wiki/IDL_PC1)
 
     4. [観測開始](https://github.com/hidaproj/dstsp/wiki/%E8%A6%B3%E6%B8%AC%E9%96%8B%E5%A7%8B)
-       - targetの観測
-          1. [プロミネンス](https://github.com/hidaproj/dstsp/wiki/target%E3%81%AE%E8%A6%B3%E6%B8%AC)
+       
+        1. [diskcenter](https://github.com/hidaproj/dstsp/wiki/disk-center)
+        2. [**sunspot**](https://github.com/hidaproj/dstsp/wiki/%E9%BB%92%E7%82%B9) 
+        3. [**prominence**](https://github.com/hidaproj/dstsp/wiki/target%E3%81%AE%E8%A6%B3%E6%B8%AC)
+        4. [**sunspot**](https://github.com/hidaproj/dstsp/wiki/%E9%BB%92%E7%82%B9) 
+        5. [diskcenter](https://github.com/hidaproj/dstsp/wiki/disk-center)
+        6. [turret](https://github.com/hidaproj/dstsp/wiki/%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%96%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A6%B3%E6%B8%AC%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E5%8F%96%E5%BE%97)    
+        7. [**+Q**](https://github.com/hidaproj/dstsp/wiki/%E7%9B%B4%E7%B7%9A%E5%81%8F%E5%85%89%E6%9D%BF)
+        8. [**flat**](https://github.com/hidaproj/dstsp/wiki/flat)
+        9. [**dark**](https://github.com/hidaproj/dstsp/wiki/dark)
 
-       - キャリブレーションデータの取得
-          1. [直線偏光板](https://github.com/hidaproj/dstsp/wiki/%E7%9B%B4%E7%B7%9A%E5%81%8F%E5%85%89%E6%9D%BF)
-          2. [黒点](https://github.com/hidaproj/dstsp/wiki/%E9%BB%92%E7%82%B9)
-          3. [disk center](https://github.com/hidaproj/dstsp/wiki/disk-center)
-          4. [flat](https://github.com/hidaproj/dstsp/wiki/flat)
-          5. [dark](https://github.com/hidaproj/dstsp/wiki/dark)
+ 
 
     5. 観測終了
         1. [データ転送](https://github.com/hidaproj/dstsp/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E8%BB%A2%E9%80%81) 
