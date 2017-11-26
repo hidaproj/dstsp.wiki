@@ -65,8 +65,7 @@ IQUVは`/sp_pub/save/`の下に保存される
     - `[Prep]`を押すとwindowが出る
     - click center between left and right images (左右２偏光のimageの間をクリック)
     - click left hair line; click right hair line; click lower spectral line; click upper spectral line を２つの画像に対して行う
-    - window 1に位置合わせの結果が表示される　
-    - save this result? y or n   
+    - window 1に位置合わせの結果が表示されるのでsaveするかどうか決める
     - yを押すと kxky.sav が作成される　(位置合わせのsave file)
     - start calculation of retardation and offset angle 　
     - click left-lower corner; click right-upper corner (スペクトル含めた広範囲でよい)
