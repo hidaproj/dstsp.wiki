@@ -13,7 +13,7 @@
 - 観測プログラムをを立ち上げる
 
 	```
-    IDL> .r progui
+    IDL> .r utfobs
 	```
 
 
