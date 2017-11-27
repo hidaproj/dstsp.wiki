@@ -6,8 +6,8 @@
 
 1. [観測手順](https://github.com/hidaproj/dstsp/wiki/観測手順)
 
-    1. [一階での準備](https://github.com/hidaproj/dstsp/wiki/一階での準備)
-    2. [パソコンとカメラと焦点面のセットアップ](https://github.com/hidaproj/dstsp/wiki/パソコンとカメラのセットアップ)
+    1. [一階での準備](https://github.com/hidaproj/dstsp/wiki/１階での準備)
+    2. [パソコンとカメラと焦点面のセットアップ](https://github.com/hidaproj/dstsp/wiki/２階での準備)
     3. [（キャリブレーション観測の準備）](https://github.com/hidaproj/dstsp/wiki/%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%96%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A6%B3%E6%B8%AC%E3%81%AE%E6%BA%96%E5%82%99)
     4. [IDLセッティング](https://github.com/hidaproj/dstsp/wiki/IDLセッティング)
 		1. [IDL: slitjaw](https://github.com/hidaproj/dstsp/wiki/IDL_slitjaw)
