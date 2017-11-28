@@ -57,11 +57,11 @@
 
 10. 波長板の名前
 
-	- ** Wave plate: LUCEO127#2 **
+	- **Wave plate: LUCEO127#2**
 
 11. filename を決める。これはデータの名前の頭になる。
 
-	- ** Fname: pro **（prominenceの場合）
+	- **Fname: pro**（prominenceの場合）
 	- キーボード`[enter]`を押す
 
 
