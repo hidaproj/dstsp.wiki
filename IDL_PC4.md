@@ -38,7 +38,7 @@
 
 6. 同期を確保するための待つ時間（臨機応変）
 
-	- Waiting: 12 sec
+	- **Waiting: 12 sec**
 	- キーボード`[enter]`を押す
 
 7. cadence modeまだできてないので、
@@ -47,7 +47,7 @@
 
 8. 波長対応関係
 
-	- Wavelength: 10830 A
+	- **Wavelength: 10830 A**
 	- キーボード`[enter]`を押す
 
 9. 波長板の回転周期（ここはfilenameに残すため）
@@ -61,7 +61,7 @@
 
 11. filename を決める。これはデータの名前の頭になる。
 
-	- Fname: pro （prominenceの場合）
+	- **Fname: pro **（prominenceの場合）
 	- キーボード`[enter]`を押す
 
 
