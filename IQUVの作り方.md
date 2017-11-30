@@ -54,7 +54,7 @@
     - file数が出てくる　(キャリブレーション観測のときはflatをとらないので０になる)
     - `[Prep]`を押すとwindowが出る（ファイル数が０のときは、成分がすべて１のflatができる）
     - click center between left and right images (左右２偏光のimageの間をクリック)
-    - click a spectral line  **(why?)**
+    - click a spectral line  (spectrumの傾きをなおして、スリット方向に平均するため)
     - click the same spectral line 
     - flatが自動的にsaveされる
 
