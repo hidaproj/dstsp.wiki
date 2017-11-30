@@ -1,7 +1,9 @@
 ## IQUVの作り方
 ---
 
-IQUVは`/sp_pub/save/`の下に保存される
+通常の観測、キャリブレーション観測のIQUVを求める
+
+メモ　：　IQUVは`/sp_pub/save/`の下に保存される
 
 **`[]`: ボタン** 
 
@@ -49,8 +51,8 @@ IQUVは`/sp_pub/save/`の下に保存される
     ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_flat.png)
 
     - flat* と入力し`Enter`をクリック
-    - file数が出てくる
-    - `[Prep]`を押すとwindowが出る
+    - file数が出てくる　(キャリブレーション観測のときはflatをとらないので０になる)
+    - `[Prep]`を押すとwindowが出る（ファイル数が０のときは、成分がすべて１のflatができる）
     - click center between left and right images (左右２偏光のimageの間をクリック)
     - click a spectral line  **(why?)**
     - click the same spectral line 
@@ -84,6 +86,7 @@ IQUVは`/sp_pub/save/`の下に保存される
     ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_DSTMM.png)
 
     - He10830の場合は　2016-12-02w10830.sav
+    - キャリブレーション観測の時は、適当に１つを選択
 
 11. 円偏光のVの符号を指定
 
@@ -107,7 +110,7 @@ IQUVは`/sp_pub/save/`の下に保存される
 
     - FILEに pr* と入力し`Enter`をクリック
     - file数が出てくる
-    - sunを選択し、reductionをクリックするとIQUVが出る
+    - sunを選択し、reductionをクリックするとIQUVが出る(キャリブレーション観測のときはスリットを選択)
     - IDLのstepperというプログラムで結果を確認する
 
 14. 結果を花山天文台のhomepageにupload
