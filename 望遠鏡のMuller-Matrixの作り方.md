@@ -26,6 +26,8 @@
    IDL> dsthssp_calib
    ```    
 
+![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_calib.png)
+
 4. calibration dataを指定
 
 
