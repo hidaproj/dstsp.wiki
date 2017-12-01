@@ -1,7 +1,7 @@
 ## dsthssp_calibの使い方
 ---
 
-[3. IQUVの作り方](https://github.com/hidaproj/dstsp/wiki/IQUV%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)で求めたキャリブレーションデータのIQUVから望遠鏡のMuller Matrixを作る
+[IQUVの作り方](https://github.com/hidaproj/dstsp/wiki/IQUV%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)で求めたキャリブレーションデータのIQUVから望遠鏡のMuller Matrixを作る
  
 
 ---
