@@ -28,7 +28,7 @@
 
 ![](https://www.kwasan.kyoto-u.ac.jp/~okada/pictures/hsp_manual/dsthssp_calib.png)
 
-4. calibration dataを指定
+4. calibration dataを指定 ('/sp_pub/save/' の下に入っている)
 
 
 5. Data taken by first triggered camera を指定 (turretの情報はfirst trigger cameraにしか入っていないため)
